@@ -3,6 +3,18 @@
 Drum & bass à 174 BPM pour RG 40XXV: séquenceur 16 pas, 5 pistes de sons interchangeables (KICK, CLICK, GLITCH, SLICE, SUB),
 stutter et dirty LPF pilotés par le stick, indépendants par piste.
 
+## Télécharger (RG40XX V sous Knulli)
+
+**[⬇ GLITCH-POP-knulli.zip](https://github.com/TRIGG-R/GLITCH-POP/raw/main/release/GLITCH-POP-knulli.zip)** · paquet d'essai, pas encore testé sous Knulli.
+
+Installation directe sur la console, en SSH (`ssh root@ADRESSE_IP`) :
+
+```bash
+cd /userdata/roms/ports && curl -fL -o gp.zip https://github.com/TRIGG-R/GLITCH-POP/raw/main/release/GLITCH-POP-knulli.zip && unzip -o gp.zip && rm gp.zip
+```
+
+Puis Start → Game Settings → Update Gamelists, et Ports → GLITCH-POP. Quitter : tenir Start + Select.
+
 ![GLITCH-POP, écran principal](docs/images/main.png)
 
 ![Écran principal pendant un geste en boucle avec effet glitch](docs/images/main-stick.png)
